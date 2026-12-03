@@ -189,39 +189,82 @@ button{cursor:pointer;}
 .toast{position:absolute;left:50%;bottom:90px;z-index:200;max-width:85%;transform:translateX(-50%) translateY(15px);opacity:0;pointer-events:none;padding:11px 17px;border-radius:30px;color:#fff;background:#072b63;font-size:11px;text-align:center;transition:.23s;}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
 
-/* TILA EQUB */
-.equb-entry{margin:18px;padding:17px;border-radius:21px;color:#fff;background:radial-gradient(circle at 100% 0%,rgba(255,255,255,.24),transparent 38%),linear-gradient(135deg,#063b79,#168ce8);box-shadow:0 12px 28px rgba(7,70,145,.15);}
-.equb-entry-top{display:flex;align-items:center;justify-content:space-between;gap:10px;}
-.equb-entry-mark{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);font-size:23px;}
-.equb-entry h3{font-size:19px;margin-top:13px;}
-.equb-entry p{font-size:11px;line-height:1.6;color:rgba(255,255,255,.84);margin-top:6px;}
-.equb-entry button{margin-top:14px;border:0;border-radius:12px;background:#fff;color:#063b79;padding:11px 15px;font-size:11px;font-weight:850;}
-.equb-hero{padding:22px 20px 25px;color:#fff;background:radial-gradient(circle at 100% 0%,#248de0 0%,transparent 40%),linear-gradient(145deg,#063b79,#031d49);border-radius:0 0 28px 28px;}
-.equb-hero .eyebrow{font-size:10px;letter-spacing:1.5px;color:#c9e5ff;font-weight:800;}
-.equb-hero h1{font-size:25px;margin-top:9px;}
-.equb-hero p{font-size:11px;line-height:1.65;color:rgba(255,255,255,.82);margin-top:7px;}
-.equb-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;}
-.equb-metric{padding:11px 8px;border-radius:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);}
-.equb-metric span{display:block;font-size:9px;color:#d5eaff;}
-.equb-metric b{display:block;margin-top:5px;font-size:13px;}
-.equb-action-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px;}
-.equb-action{border:1px solid #dceafa;border-radius:15px;padding:14px 12px;background:#fff;color:var(--navy);text-align:left;}
-.equb-action .ico{font-size:21px;}
-.equb-action b{display:block;font-size:12px;margin-top:8px;}
-.equb-action span{display:block;font-size:9px;color:var(--muted);margin-top:4px;line-height:1.4;}
-.equb-group{padding:15px;margin-bottom:10px;border:1px solid #deebf7;border-radius:17px;background:#fff;box-shadow:0 6px 17px rgba(18,73,139,.045);}
-.equb-group-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}
-.equb-group h4{font-size:13px;color:var(--navy-deep);}
-.equb-group p{font-size:10px;color:var(--muted);line-height:1.5;margin-top:5px;}
-.equb-tag{padding:6px 8px;border-radius:20px;background:#eaf4ff;color:#0867c5;font-size:9px;font-weight:800;white-space:nowrap;}
-.equb-group-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:13px;padding-top:11px;border-top:1px solid #edf2f8;}
-.equb-group-meta span{display:block;color:var(--muted);font-size:9px;}
-.equb-group-meta b{display:block;color:var(--navy);font-size:11px;margin-top:4px;}
-.equb-group .btn{margin-top:13px;padding:11px;font-size:11px;}
-.equb-form-panel{display:none;margin-top:14px;padding:15px;border:1px solid #dceafa;border-radius:17px;background:#fff;}
-.equb-form-panel.show{display:block;}
-.equb-note{padding:11px 12px;border-radius:12px;background:#fff8e8;color:#82641c;font-size:9px;line-height:1.55;margin-top:13px;}
-
+/* TILA EQUB — refined responsive layout */
+.equb-page{background:#f4f8fd;padding-bottom:30px}
+.equb-topbar{height:68px;padding:0 19px;display:flex;align-items:center;gap:12px;background:#fff;border-bottom:1px solid #e9f0f7}
+.equb-topbar>button{width:36px;height:36px;border:0;border-radius:12px;background:#edf5ff;color:#063b79;font-size:25px}
+.equb-topbar>div:nth-child(2){display:flex;flex-direction:column;gap:2px;flex:1}
+.equb-topbar>div:nth-child(2) span{font-size:8px;letter-spacing:1.6px;color:#7d91aa;font-weight:800}
+.equb-topbar>div:nth-child(2) b{font-size:15px;color:#082b5b}
+.equb-top-icon{width:34px;height:34px;border-radius:11px;background:#fff5dc;color:#b98219;display:grid;place-items:center}
+.equb-hero{padding:25px 21px 24px;color:#fff;background:radial-gradient(circle at 95% 5%,rgba(61,161,255,.55),transparent 35%),linear-gradient(145deg,#062b63,#041a3c);border-radius:0 0 27px 27px}
+.equb-kicker,.equb-overline{font-size:9px;letter-spacing:1.5px;font-weight:850;color:#8ccaff}
+.equb-hero h1{font-size:27px;line-height:1.24;margin-top:13px;letter-spacing:-.5px}
+.equb-hero>p{font-size:11px;line-height:1.7;color:#d5e6f9;margin-top:10px;max-width:310px}
+.equb-hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.equb-hero-stats>div{padding:11px 9px;border-radius:13px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12)}
+.equb-hero-stats small{display:block;font-size:8px;color:#c2d9f1}
+.equb-hero-stats b{display:block;font-size:14px;margin-top:5px}
+.equb-content{padding:22px 17px 34px}
+.equb-intro{display:flex;align-items:flex-end;justify-content:space-between;margin:0 1px 16px}
+.equb-intro h2{font-size:19px;color:#082b5b;margin-top:5px}
+.equb-intro p{font-size:10px;color:#788ba4;margin-top:5px}
+.equb-count{font-size:8px;letter-spacing:1px;color:#63809f;font-weight:850;padding-bottom:3px}
+.equb-category{padding:15px;margin-bottom:14px;border:1px solid #e1eaf4;border-radius:19px;background:#fff;box-shadow:0 7px 22px rgba(11,54,102,.045)}
+.equb-category-head{display:flex;align-items:center;gap:10px;position:relative;margin-bottom:13px}
+.equb-category-icon{width:39px;height:39px;border-radius:13px;background:#eaf4ff;color:#0868bd;display:grid;place-items:center;font-size:20px}
+.equb-category-head h3{font-size:14px;color:#092d5c}
+.equb-category-head p{font-size:9px;color:#7a8da4;margin-top:4px}
+.equb-plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.equb-plan{padding:12px;border:1px solid #e6eef7;border-radius:14px;background:#fbfdff;min-width:0}
+.equb-plan-top{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.equb-plan-symbol{width:30px;height:30px;border-radius:10px;background:#eaf4ff;color:#176eb8;display:grid;place-items:center}
+.equb-tag{padding:5px 7px;border-radius:20px;background:#edf5ff;color:#1768ad;font-size:8px;font-weight:850}
+.equb-plan h4{font-size:12px;color:#0a2d5d;margin-top:12px}
+.equb-plan p{font-size:9px;line-height:1.55;color:#788ba2;margin-top:6px;min-height:55px}
+.equb-outline-btn{width:100%;display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding:9px;border:1px solid #d9e7f5;border-radius:10px;background:#fff;color:#0759a5;font-size:9px;font-weight:800}
+.equb-category-foot{margin-top:12px;padding:10px;border-radius:10px;background:#f4f8fd;color:#788ba2;font-size:9px;line-height:1.5}
+.special-category{border-color:#eadbb8;background:linear-gradient(180deg,#fffefa,#fff)}
+.special-icon{background:#fff3d7;color:#b77d14}
+.equb-featured{margin-left:auto;padding:6px 8px;border-radius:20px;background:#fff3d7;color:#9c6a0c;font-size:8px;font-weight:900;letter-spacing:.7px}
+.equb-special-plan{overflow:hidden;border:1px solid #e8d8b4;border-radius:15px}
+.equb-special-banner{display:flex;align-items:center;justify-content:space-between;padding:14px 15px;color:#fff;background:linear-gradient(120deg,#092e5c,#145b94)}
+.equb-special-banner>div:first-child span{font-size:8px;letter-spacing:1.2px;color:#f4d998;font-weight:850}
+.equb-special-banner h4{font-size:15px;margin-top:6px}
+.equb-special-mark{width:49px;height:49px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:20px;font-weight:900;color:#ffdf94}
+.equb-special-mark span{font-size:7px;letter-spacing:1px}
+.equb-payout{padding:15px;text-align:center;background:#fffaf0;border-bottom:1px solid #f0e6d2}
+.equb-payout small,.equb-payout span{display:block;font-size:9px;color:#88734c}
+.equb-payout strong{display:block;font-size:29px;color:#95620d;margin:5px 0}
+.equb-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:5px 13px}
+.equb-breakdown>div{padding:10px 4px;border-bottom:1px solid #f0f2f5}
+.equb-breakdown span{display:block;font-size:8px;color:#8291a3}
+.equb-breakdown b{display:block;font-size:11px;color:#173b65;margin-top:4px}
+.equb-total{display:flex;justify-content:space-between;align-items:center;padding:13px;background:#f5f8fc}
+.equb-total span{font-size:9px;color:#657b94}
+.equb-total b{font-size:15px;color:#092d5c}
+.equb-special-copy{padding:12px 13px 2px;font-size:9px;line-height:1.65;color:#667d95}
+.equb-special-plan>.btn{width:calc(100% - 26px);margin:12px 13px 14px;padding:12px;font-size:10px}
+.equb-risk-note{margin-top:11px;padding:12px;border-radius:12px;background:#fff7e8;border:1px solid #f2e3c3;color:#81611f}
+.equb-risk-note b{font-size:10px}
+.equb-risk-note p{font-size:9px;line-height:1.65;margin-top:5px}
+.equb-create-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px;border-radius:17px;background:#082e60;color:#fff}
+.equb-create-cta .equb-overline{color:#a6d4ff}
+.equb-create-cta h3{font-size:13px;margin-top:5px}
+.equb-create-cta p{font-size:9px;color:#c4d7eb;margin-top:5px;line-height:1.5}
+.equb-create-cta button{flex:0 0 auto;padding:10px 11px;border:0;border-radius:11px;background:#fff;color:#07366d;font-size:9px;font-weight:850}
+.equb-form-panel{display:none;margin-top:12px;padding:15px;border:1px solid #dceafa;border-radius:17px;background:#fff}
+.equb-form-panel.show{display:block}
+.equb-form-panel h3{font-size:15px;margin-bottom:14px;color:#082b5b}
+.equb-how{margin-top:23px;padding:17px;border-radius:17px;background:#fff;border:1px solid #e4edf6}
+.equb-how h3{font-size:16px;color:#082b5b;margin:5px 0 14px}
+.equb-how-step{display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid #edf2f7}
+.equb-how-step i{width:30px;height:30px;flex:0 0 auto;border-radius:10px;background:#edf5ff;color:#1268b3;display:grid;place-items:center;font-size:9px;font-style:normal;font-weight:900}
+.equb-how-step b,.equb-how-step span{display:block}
+.equb-how-step b{font-size:10px;color:#14365e}
+.equb-how-step span{font-size:9px;color:#7c8da2;margin-top:4px}
+.equb-note{margin-top:14px;padding:12px;border-radius:12px;background:#edf4fb;color:#627b95;font-size:9px;line-height:1.65}
+@media(max-width:360px){.equb-plan-grid{grid-template-columns:1fr}.equb-plan p{min-height:0}}
 @media(max-width:430px){
   body{background:#fff;}
   .phone{width:100vw;height:100vh;max-height:none;border-radius:0;box-shadow:none;}
@@ -478,61 +521,65 @@ button{cursor:pointer;}
         <div class="next-area"><button class="btn btn-primary" type="button" onclick="loanNext(2)">ቀጣይ</button></div>
       </div>
 
-      <div id="loanStep2" class="loan-step" style="display:none;">
-        <h2 style="font-size:20px;">የብድር ዝርዝር</h2>
-        <p class="small" style="margin:7px 0 22px;">ለማመልከቻዎ የሚፈለገውን መረጃ ያስገቡ።</p>
-        <div class="field"><label>የሚፈልጉት መጠን (ብር)</label><input id="loanAmount" type="number" min="1" placeholder="መጠኑን ያስገቡ"></div>
-        <div class="field"><label>የክፍያ ጊዜ</label>
-          <select id="loanPeriod">
-            <option value="">የክፍያ ጊዜ ይምረጡ</option>
-            <option>3 ወር</option><option>6 ወር</option><option>12 ወር</option><option>18 ወር</option><option>24 ወር</option>
-          </select>
+      <div id="loanStep2"<section id="equbPage" class="screen">
+  <div class="page equb-page">
+    <div class="equb-topbar"><button type="button" onclick="showScreen('home')" aria-label="Back">‹</button><div><span>TILA SAACO</span><b>ጥላ እቁብ</b></div><div class="equb-top-icon">✦</div></div>
+    <div class="equb-hero">
+      <div class="equb-kicker">DIGITAL SAVINGS · COMMUNITY FINANCE</div>
+      <h1>በጋራ ይቆጥቡ፣<br>ግቦችዎን ያሳኩ</h1>
+      <p>ለፍላጎትዎ የሚስማማውን የእቁብ አይነት ይምረጡ። የመዋጮ ሁኔታንና የተሳትፎ መረጃን በአንድ ቦታ ይከታተሉ።</p>
+      <div class="equb-hero-stats"><div><small>የእቁብ አይነቶች</small><b>02</b></div><div><small>የቡድን አባልነት</small><b>0</b></div><div><small>የተከፈለ መዋጮ</small><b>Br 0</b></div></div>
+    </div>
+    <div class="content equb-content">
+      <div class="equb-intro"><div><span class="equb-overline">CHOOSE YOUR PLAN</span><h2>የእቁብ አይነቶች</h2><p>በአሰራር ሂደታቸው የተለዩ ሁለት ዋና አማራጮች</p></div><span class="equb-count">02 PLANS</span></div>
+      <div class="equb-category">
+        <div class="equb-category-head"><span class="equb-category-icon">◷</span><div><h3>መደበኛ እቁብ</h3><p>በተራ የሚከፈል የቡድን ቁጠባ</p></div></div>
+        <div class="equb-plan-grid">
+          <article class="equb-plan">
+            <div class="equb-plan-top"><span class="equb-plan-symbol">◷</span><span class="equb-tag">ወርሃዊ</span></div>
+            <h4>ወርሃዊ እቁብ</h4><p>በየወሩ በተወሰነ መጠን በመዋጮ የሚካሄድ መደበኛ የቡድን ቁጠባ።</p>
+            <button class="equb-outline-btn" type="button" onclick="joinEqub('ወርሃዊ እቁብ')">ዝርዝር / ይቀላቀሉ <span>→</span></button>
+          </article>
+          <article class="equb-plan">
+            <div class="equb-plan-top"><span class="equb-plan-symbol">▦</span><span class="equb-tag">ሳምንታዊ</span></div>
+            <h4>ሳምንታዊ እቁብ</h4><p>በየሳምንቱ በተወሰነ መጠን በመዋጮ የሚካሄድ የቁጠባ አማራጭ።</p>
+            <button class="equb-outline-btn" type="button" onclick="joinEqub('ሳምንታዊ እቁብ')">ዝርዝር / ይቀላቀሉ <span>→</span></button>
+          </article>
         </div>
-        <div class="field"><label>የብድሩ ዓላማ</label><textarea id="loanPurpose" placeholder="ብድሩን ለምን እንደሚጠቀሙ በአጭሩ ይግለጹ"></textarea></div>
-        <div class="next-area"><button class="btn btn-light" type="button" onclick="loanNext(1)">ተመለስ</button><button class="btn btn-primary" type="button" onclick="loanNext(3)">ቀጣይ</button></div>
+        <div class="equb-category-foot">የአባላት ብዛት፣ የመዋጮ መጠንና የተራ ስርዓት በእያንዳንዱ የቡድን ውል ይወሰናል።</div>
       </div>
-
-      <div id="loanStep3" class="loan-step" style="display:none;">
-        <h2 style="font-size:20px;">ሰነዶች</h2>
-        <p class="small" style="margin:7px 0 22px;">የሚፈለጉ ሰነዶች በመረጡት የብድር አይነት ይወሰናሉ።</p>
-        <div id="applicationDocuments"></div>
-        <div class="policy-note">የመጨረሻ የሰነድ መስፈርቶች፣ ብቁነት፣ የብድር መጠን፣ ዋጋ/ክፍያ እና የመመለሻ ውሎች በTILA SAACO ፖሊሲ እና ፍቃድ ይወሰናሉ።</div>
-        <div class="next-area"><button class="btn btn-light" type="button" onclick="loanNext(2)">ተመለስ</button><button class="btn btn-primary" type="button" onclick="loanNext(4)">ቀጣይ</button></div>
-      </div>
-
-      <div id="loanStep4" class="loan-step" style="display:none;">
-        <h2 style="font-size:20px;">ይገምግሙ እና ያስገቡ</h2>
-        <p class="small" style="margin:7px 0 22px;">ከማስገባትዎ በፊት ማመልከቻዎን ይመልከቱ።</p>
-        <div class="application-box">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:15px;font-size:12px;">
-            <span class="small">የብድር አይነት</span><b id="reviewType">-</b>
-            <span class="small">የተጠየቀ መጠን</span><b id="reviewAmount">-</b>
-            <span class="small">የክፍያ ጊዜ</span><b id="reviewPeriod">-</b>
-            <span class="small">ዓላማ</span><b id="reviewPurpose">-</b>
+      <div class="equb-category special-category">
+        <div class="equb-category-head"><span class="equb-category-icon special-icon">✦</span><div><h3>ጥላ ልዩ እቁብ</h3><p>ቀድሞ ክፍያ የሚያገኙበት በተለየ ውል የሚሰራ ፓኬጅ</p></div><span class="equb-featured">SPECIAL</span></div>
+        <article class="equb-special-plan">
+          <div class="equb-special-banner"><div><span>EARLY PAYOUT PACKAGE</span><h4>45 ቀን የቅድሚያ ክፍያ</h4></div><div class="equb-special-mark">45<span>DAYS</span></div></div>
+          <div class="equb-payout"><small>በ45ኛው ቀን የታቀደ ክፍያ</small><strong>Br 200,000</strong><span>የታቀደ የቅድሚያ ክፍያ</span></div>
+          <div class="equb-breakdown">
+            <div><span>ዕለታዊ መዋጮ</span><b>Br 2,000</b></div>
+            <div><span>የዋና መዋጮ ቀናት</span><b>100 ቀን</b></div>
+            <div><span>የአገልግሎት ክፍያ</span><b>Br 10,000</b></div>
+            <div><span>አጠቃላይ ጊዜ</span><b>105 ቀን</b></div>
           </div>
-        </div>
-        <div class="next-area"><button class="btn btn-light" type="button" onclick="loanNext(3)">ተመለስ</button><button class="btn btn-primary" type="button" onclick="submitLoan()">ማመልከቻ አስገባ</button></div>
+          <div class="equb-total"><span>የታቀደ ጠቅላላ ክፍያ</span><b>Br 210,000</b></div>
+          <p class="equb-special-copy">ተሳታፊው በ45ኛው ቀን የቅድሚያ ክፍያውን ከተቀበለ በኋላ የቀረውን የመዋጮ ጊዜ እስኪያጠናቅቅ ክፍያውን ይቀጥላል። ይህ የእጣ ወይም የተራ ስርዓት አይደለም።</p>
+          <button class="btn btn-primary" type="button" onclick="showEqubSpecialDetails()">የፓኬጁን ሂደት ይመልከቱ</button>
+        </article>
+        <div class="equb-risk-note"><b>አስፈላጊ ማስታወሻ</b><p>45 ቀን × Br 2,000 = Br 90,000 ብቻ ይሆናል። ስለዚህ Br 200,000 በ45ኛው ቀን መክፈል የቀድሞ ፋይናንስ ምንጭ፣ የክሬዲት ብቃት ግምገማ፣ የነባሪ አደጋ መቆጣጠሪያና ተገቢ የህግ ፈቃድ ይፈልጋል። የመጨረሻ ውልና ክፍያ ከማረጋገጥ በፊት ይህ የእቅድ ማሳያ ብቻ ነው።</p></div>
       </div>
+      <div class="equb-create-cta"><div><span class="equb-overline">BUILD YOUR SAVINGS CIRCLE</span><h3>የራስዎን እቁብ ይፍጠሩ</h3><p>የቡድን ስም፣ አባላትና የመዋጮ ሁኔታ ይግለጹ።</p></div><button type="button" onclick="toggleEqubCreate(true)">＋ ይፍጠሩ</button></div>
+      <div id="equbCreatePanel" class="equb-form-panel">
+        <h3>አዲስ የእቁብ ጥያቄ</h3>
+        <div class="field"><label>የእቁብ ስም</label><input id="newEqubName" placeholder="ለምሳሌ የቤተሰብ እቁብ"></div>
+        <div class="field"><label>የአባላት ብዛት</label><input id="newEqubMembers" type="number" min="2" max="100" placeholder="ለምሳሌ 12"></div>
+        <div class="field"><label>የመዋጮ መጠን (ብር)</label><input id="newEqubAmount" type="number" min="1" placeholder="ለምሳሌ 1000"></div>
+        <div class="field"><label>የመዋጮ ድግግሞሽ</label><select id="newEqubFrequency"><option value="ወርሃዊ">ወርሃዊ</option><option value="ሳምንታዊ">ሳምንታዊ</option><option value="በየ15 ቀኑ">በየ15 ቀኑ</option></select></div>
+        <button class="btn btn-primary" type="button" onclick="createEqubRequest()">የእቁብ ጥያቄ ያስገቡ</button>
+        <button class="btn btn-light" type="button" style="margin-top:8px" onclick="toggleEqubCreate(false)">ዝጋ</button>
+      </div>
+      <div class="equb-how"><span class="equb-overline">HOW IT WORKS</span><h3>እንዴት ይሰራል?</h3><div class="equb-how-step"><i>01</i><div><b>አይነት ይምረጡ</b><span>መደበኛ ወይም ልዩ እቁብ ይምረጡ።</span></div></div><div class="equb-how-step"><i>02</i><div><b>ውሉን ያንብቡ</b><span>መዋጮ፣ ክፍያ፣ ቀንና የአገልግሎት ዋጋ ያረጋግጡ።</span></div></div><div class="equb-how-step"><i>03</i><div><b>ማረጋገጫ ያግኙ</b><span>ማንነትና ብቃት ከተገመገመ በኋላ በተፈቀደ ሂደት ይቀጥሉ።</span></div></div></div>
+      <div class="equb-note">ይህ ገጽ የUI እና የእቅድ ማሳያ ነው። እውነተኛ ምዝገባ፣ ክፍያ፣ የአባላት ማረጋገጫ፣ የቅድሚያ ክፍያና የገንዘብ ማስተላለፍ Backend፣ የተቋሙ ፈቃድና የተፈቀደ የአሰራር ሂደት ከተዘጋጀ በኋላ ብቻ ይሰራሉ።</div>
     </div>
   </div>
-</section>
-
-<section id="statusPage" class="screen">
-  <div class="page">
-    <div class="page-header"><button type="button" onclick="showScreen('home')">‹</button><h2>የብድር ማመልከቻ</h2></div>
-    <div class="content">
-      <div class="application-box">
-        <span class="status">በግምገማ ላይ</span>
-        <h3 id="statusLoanName" style="margin-top:13px;">TILA Grow</h3>
-        <div class="balance" id="statusLoanAmount" style="font-size:24px;">ማመልከቻው ገብቷል</div>
-        <p class="small" style="margin-top:5px;">TILA SAACO Microfinance</p>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-item"><div class="timeline-left"><div class="timeline-dot done">✓</div><div class="timeline-line"></div></div><div class="timeline-text"><b>ማመልከቻ ገብቷል</b><span>ማመልከቻዎ በትክክል ደርሶናል።</span></div></div>
-        <div class="timeline-item"><div class="timeline-left"><div class="timeline-dot done">✓</div><div class="timeline-line"></div></div><div class="timeline-text"><b>በግምገማ ላይ</b><span>ማመልከቻዎና ሰነዶችዎ በመገምገም ላይ ናቸው።</span></div></div>
-        <div class="timeline-item"><div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div><div class="timeline-text"><b>ውሳኔ</b><span>ግምገማው እስኪጠናቀቅ በመጠበቅ ላይ።</span></div></div>
-        <div class="timeline-item"><div class="timeline-left"><div class="timeline-dot"></div></div><div class="timeline-text"><b>የብድር መልቀቅ</b><span>ከፍቃድና ከሚፈለገው ሂደት በኋላ ይፈፀማል።</span></div></div>
+</section><span>ከፍቃድና ከሚፈለገው ሂደት በኋላ ይፈፀማል።</span></div></div>
       </div>
     </div>
   </div>
@@ -774,6 +821,9 @@ function submitLoan(){
   document.getElementById("statusLoanAmount").textContent=amount>0?"Br "+amount.toLocaleString():"ማመልከቻው ገብቷል";
   toast("ማመልከቻዎ በትክክል ገብቷል");
   setTimeout(()=>{showScreen("statusPage");},700);
+}
+function showEqubSpecialDetails(){
+  toast("የቅድሚያ ክፍያው በ45ኛው ቀን ነው፤ ጠቅላላ ክፍያ 105 ቀን ይቆያል።");
 }
 function toggleEqubCreate(show){
   const panel=document.getElementById("equbCreatePanel");
